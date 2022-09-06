@@ -1,0 +1,15 @@
+**O que é GIT?**
+Ferramenta de controle de versão para códigos de programação
+
+Submeter os trabalhos da disciplina no git
+
+**Conceito de trabalho no git**
+- repositório
+- index
+- working area 
+
+ciclos de trabalho no git, são comandos que você digita para enviar os arquivos para o repositório
+
+referencia para treinar comandos linux: [linuxjourney.com](http://linuxjourney.com/)
+software para usar git na disciplina: GitBash
+link de download gitbash: [git-scm.com](http://git-scm.com/)
