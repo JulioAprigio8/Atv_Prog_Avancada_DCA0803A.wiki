@@ -1,5 +1,4 @@
-**O que é GIT?**
-Ferramenta de controle de versão para códigos de programação
+**O que é GIT?**Ferramenta de controle de versão para códigos de programação
 
 Submeter os trabalhos da disciplina no git
 
@@ -8,16 +7,17 @@ Submeter os trabalhos da disciplina no git
 - index
 - working area 
 
-ciclos de trabalho no git, são comandos que você digita para enviar os arquivos para o repositório
+Ciclos de trabalho no git, são comandos que você digita para enviar os arquivos para o repositório
 
-referencia para treinar comandos linux: [linuxjourney.com](http://linuxjourney.com/)
-software para usar git na disciplina: GitBash
-link de download gitbash: [git-scm.com](http://git-scm.com/)
+ - Referencia para treinar comandos linux: [linuxjourney.com](http://linuxjourney.com/)
+ - Software para usar git na disciplina: GitBash
+ - link de download gitbash: [git-scm.com](http://git-scm.com/)
 
 links de referencia para escrever e personalizar paginas da Wiki e do README: 
-https://docs.github.com/pt/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
 
-https://docs.github.com/pt/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages
+- https://docs.github.com/pt/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
+
+- https://docs.github.com/pt/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages
 
 Para clonar o repositório do professor, digitamos o seguinte comando no gitbash:
 
