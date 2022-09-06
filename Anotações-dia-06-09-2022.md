@@ -14,4 +14,8 @@ referencia para treinar comandos linux: [linuxjourney.com](http://linuxjourney.c
 software para usar git na disciplina: GitBash
 link de download gitbash: [git-scm.com](http://git-scm.com/)
 
-link de referencia para escrever e personalizar paginas da Wiki e do README: https://docs.github.com/pt/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
+links de referencia para escrever e personalizar paginas da Wiki e do README: 
+https://docs.github.com/pt/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
+
+https://docs.github.com/pt/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages
+
