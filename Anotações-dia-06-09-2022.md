@@ -10,8 +10,7 @@ Submeter os trabalhos da disciplina no git
 Ciclos de trabalho no git, são comandos que você digita para enviar os arquivos para o repositório
 
  - Referencia para treinar comandos linux: [linuxjourney.com](http://linuxjourney.com/)
- - Software para usar git na disciplina: GitBash
- - link de download gitbash: [git-scm.com](http://git-scm.com/)
+ - Link para download: [GitBash](http://git-scm.com/) 
 
 links de referencia para escrever e personalizar paginas da Wiki e do README: 
 
