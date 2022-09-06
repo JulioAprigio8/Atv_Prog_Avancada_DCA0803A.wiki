@@ -19,3 +19,9 @@ https://docs.github.com/pt/get-started/writing-on-github/getting-started-with-wr
 
 https://docs.github.com/pt/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages
 
+Para clonar o repositório do professor, digitamos o seguinte comando no gitbash:
+$git clone git@github.com:agostinhobritonjr/dca0803.git
+$git add *
+$git commit -m "questão"
+$git push
+
